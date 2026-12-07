@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#080b15">
+        <meta name="description" content="Simon Salawu — frontend engineer intern portfolio. Explore deployed dashboards, developer tools, responsive web interfaces and workflow prototypes.">
+        <meta property="og:title" content="Simon Salawu | Frontend Engineer Portfolio">
+        <meta property="og:description" content="Project-first frontend engineering portfolio. Explore deployed interfaces, developer tools and web experiences.">
+        <title>Simon Salawu — Frontend Engineer Portfolio</title>
+        <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <a class="skip" href="#work">Skip to projects</a>
+        <header class="top" id="top">
+            <nav class="shell nav" aria-label="Main navigation">
+                <a class="brand" href="#top" aria-label="Simon Salawu home"><span class="mark">S<span>.</span></span><span>SIMON<br>SALAWU<span class="brand-sub"> / FRONTEND PORTFOLIO</span></span></a>
+                <button class="menu-toggle" aria-expanded="false" aria-controls="navlinks">Menu <span>+</span></button>
+                <div class="navlinks" id="navlinks">
+                    <a href="#work">Work</a>
+                    <a href="#approach">Approach</a>
+                    <a href="#lab">Frontend Lab</a>
+                    <a href="https://github.com/Creativecept" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </div>
+                <a class="nav-cta" href="#contact">Let's connect <span>↗</span></a>
+            </nav>
+        </header>
+        <main>
+            <section class="hero shell" aria-labelledby="hero-title">
+                <div class="hero-grid"></div>
+                <div class="orbit orbit-a"></div>
+                <div class="orbit orbit-b"></div>
+                <div class="hero-photo">
+                    <img src="assets/simon.webp" alt="Portrait of Simon Salawu" width="980" height="1218">
+                </div>
+                <span class="hero-index mono">FIG. 01 / THE BUILDER</span>
+                <div class="hero-content">
+                    <div class="eyebrow"><i class="status"></i> OPEN TO FRONTEND ENGINEERING INTERNSHIPS</div>
+                    <h1 id="hero-title">FROM DESIGN<br>TO CODE<span class="punct">.</span><br><span class="outline">BUILT FOR THE WEB.</span></h1>
+                    <p class="hero-role">Simon Salawu <span>—</span> Frontend Engineer Intern</p>
+                    <p class="lead">I turn complex workflows and product ideas into clear, usable web interfaces. My design background shapes how I approach layout, interaction and code.</p>
+                    <div class="actions">
+                        <a class="btn primary" href="#work">Explore my work <span>↘</span></a>
+                        <a class="btn ghost" href="https://github.com/Creativecept" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+                    </div>
+                </div>
+                <div class="hero-bottom mono">
+                    <span>BASED IN LAGOS, NIGERIA</span>
+                    <span class="scroll-hint">SCROLL TO EXPLORE ↓</span>
+                    <span>DESIGN × CODE × WEB</span>
+                </div>
+            </section>
+            <section class="proof shell" aria-label="Portfolio overview">
+                <div>
+                    <strong>12<span>/</span></strong>
+                    <p>Deployed project links</p>
+                </div>
+                <div>
+                    <strong>04<span>/</span></strong>
+                    <p>Project categories</p>
+                </div>
+                <div>
+                    <strong>01<span>→</span></strong>
+                    <p>Focus: frontend engineering</p>
+                </div>
+                <div class="proof-note">
+                    <span class="tiny">THE MISSION</span>
+                    <p>Thoughtful interfaces.<br>Code with purpose.</p>
+                </div>
+            </section>
+            <section class="section shell" id="work">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow"><span class="sec-no">01</span> / SELECTED WORK</div>
+                        <h2>Built to <em>solve.</em></h2>
+                    </div>
+                    <p>Explore the interfaces, layout decisions and user workflows behind my deployed projects. Each case study highlights the problem, approach and next development step.</p>
+                </div>
+                <div class="filterbar" role="group" aria-label="Filter projects">
+                    <button class="filter active" data-filter="all" aria-pressed="true">All work <span>12</span></button>
+                    <button class="filter" data-filter="tools" aria-pressed="false">Tools</button>
+                    <button class="filter" data-filter="analytics" aria-pressed="false">Analytics</button>
+                    <button class="filter" data-filter="workflows" aria-pressed="false">Workflows</button>
+                    <button class="filter" data-filter="web" aria-pressed="false">Web experiences</button>
+                </div>
+                <div id="featured" class="featured"></div>
+                <div class="archive-head">
+                    <span class="eyebrow">MORE PROJECTS / EXPLORATIONS</span>
+                    <span id="result-count" class="mono" aria-live="polite"></span>
+                </div>
+                <div id="projects" class="project-grid"></div>
+                <noscript>
+                    <p>JavaScript is required for the project explorer. Visit <a href="https://github.com/Creativecept">my GitHub</a> for project links.</p>
+                </noscript>
+            </section>
+            <section id="approach" class="section approach">
+                <div class="shell">
+                    <div class="section-head">
+                        <div>
+                            <div class="eyebrow"><span class="sec-no">02</span> / HOW I THINK</div>
+                            <h2>Purpose before <em>pixels.</em></h2>
+                        </div>
+                        <p>My product design background informs my frontend work. I start with the user’s task, organise information, then translate the design into a usable web interface.</p>
+                    </div>
+                    <div class="approach-grid">
+                        <div class="principle">
+                            <span class="mono">01 / UNDERSTAND</span>
+                            <div class="symbol">◎</div>
+                            <h3>Define the problem.</h3>
+                            <p>Identify the user, their task and the information they need to make a decision.</p>
+                        </div>
+                        <div class="principle">
+                            <span class="mono">02 / STRUCTURE</span>
+                            <div class="symbol">⊞</div>
+                            <h3>Structure the interface.</h3>
+                            <p>Use semantic structure, CSS layouts, visual hierarchy and clear interface states to make workflows understandable.</p>
+                        </div>
+                        <div class="principle">
+                            <span class="mono">03 / BUILD & REFINE</span>
+                            <div class="symbol">⌘</div>
+                            <h3>Ship, then improve.</h3>
+                            <p>Build with HTML, CSS and JavaScript fundamentals, check responsive behaviour, deploy and refine the implementation.</p>
+                        </div>
+                    </div>
+                    <div class="toolstrip">
+                        <span class="eyebrow">CURRENT TOOLKIT</span>
+                        <div>
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript fundamentals</span>
+                            <span>GitHub</span>
+                            <span>Figma</span>
+                            <span>VS Code</span>
+                            <span>Antigravity</span>
+                            <span>Responsive design</span>
+                            <span>Product design</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="lab" class="section shell lab">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow"><span class="sec-no">03</span> / FRONTEND LAB</div>
+                        <h2>Responsive by <em>design.</em></h2>
+                    </div>
+                    <p>Explore a small working example of responsive CSS Grid. Switch the viewport to see how the same components adapt to different screen widths.</p>
+                </div>
+                <div class="lab-layout">
+                    <div class="lab-art layout-lab">
+                        <div class="lab-grid" aria-hidden="true"></div>
+                        <div class="lab-demo">
+                            <div class="demo-top">
+                                <span class="mono">LAYOUT PLAYGROUND</span>
+                                <span class="demo-status mono" id="demo-size" aria-live="polite">Desktop · 3 columns</span>
+                            </div>
+                            <div class="demo-controls" role="group" aria-label="Preview viewport">
+                                <button class="demo-toggle active" data-device="desktop" aria-pressed="true">Desktop</button>
+                                <button class="demo-toggle" data-device="tablet" aria-pressed="false">Tablet</button>
+                                <button class="demo-toggle" data-device="mobile" aria-pressed="false">Mobile</button>
+                            </div>
+                            <div class="demo-stage">
+                                <div class="demo-viewport" data-device="desktop" id="demo-viewport">
+                                    <div class="demo-browser">
+                                        <i></i>
+                                        <i></i>
+                                        <i></i>
+                                        <span>component-preview</span>
+                                    </div>
+                                    <div class="demo-grid">
+                                        <div>
+                                            <b>01</b>
+                                            <span>Overview</span>
+                                            <i></i>
+                                        </div>
+                                        <div>
+                                            <b>02</b>
+                                            <span>Activity</span>
+                                            <i></i>
+                                        </div>
+                                        <div>
+                                            <b>03</b>
+                                            <span>Details</span>
+                                            <i></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <code id="demo-code">grid-template-columns: repeat(3, minmax(0, 1fr));</code>
+                        </div>
+                    </div>
+                    <div class="lab-list">
+                        <article>
+                            <span class="mono lab-num">01</span>
+                            <div>
+                                <span class="tiny">LAYOUT &amp; STRUCTURE</span>
+                                <h3>Responsive foundations</h3>
+                                <p>Use HTML structure, CSS Grid and Flexbox to create layouts that adapt to the viewport.</p>
+                                <small>Focus: hierarchy · spacing · breakpoints</small>
+                            </div>
+                        </article>
+                        <article>
+                            <span class="mono lab-num">02</span>
+                            <div>
+                                <span class="tiny">INTERACTION &amp; ACCESSIBILITY</span>
+                                <h3>Make interfaces usable</h3>
+                                <p>Develop clear controls, meaningful feedback and keyboard-friendly navigation using JavaScript fundamentals.</p>
+                                <small>Focus: interaction states · semantic HTML · focus</small>
+                            </div>
+                        </article>
+                        <article>
+                            <span class="mono lab-num">03</span>
+                            <div>
+                                <span class="tiny">CONTINUED LEARNING</span>
+                                <h3>Build beyond the prototype</h3>
+                                <p>Strengthen component architecture, API integration, validation and frontend testing through hands-on practice.</p>
+                                <small>Focus: reusable code · reliability · maintainability</small>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="section contact" id="contact">
+                <div class="shell contact-inner">
+                    <div class="contact-photo" aria-hidden="true">
+                        <img src="assets/simon.webp" alt="" width="980" height="1218" loading="lazy">
+                    </div>
+                    <div class="contact-content">
+                        <div class="eyebrow"><i class="status"></i> AVAILABLE FOR OPPORTUNITIES</div>
+                        <h2>Let's build<br><em>what's next.</em></h2>
+                        <p>I’m looking for a frontend engineering internship or project collaboration where I can contribute thoughtful interfaces, responsive layouts and product thinking while strengthening my practical JavaScript and software development skills.</p>
+                        <div class="actions">
+                            <a class="btn primary" href="mailto:salawusimon3@gmail.com?subject=Frontend%20Engineering%20Opportunity">Email me ↗</a>
+                            <button class="btn ghost" id="copy-email">Copy email <span>⧉</span></button>
+                        </div>
+                        <p class="email mono">salawusimon3@gmail.com</p>
+                        <span id="copy-status" role="status" class="mono"></span>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="shell footer">
+            <a class="brand" href="#top"><span class="mark">S<span>.</span></span><span>SIMON SALAWU</span></a>
+            <span>Designed to be useful. Built to evolve.</span>
+            <div>
+                <a href="https://github.com/Creativecept" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="#top">Back to top ↑</a>
+            </div>
+            <span class="copyright">© <span id="year">2026</span> Simon Salawu.</span>
+        </footer>
+        <dialog id="case-dialog" aria-labelledby="case-title">
+            <div class="dialog-inner">
+                <button class="close" aria-label="Close case study">×</button>
+                <div id="case-content"></div>
+            </div>
+        </dialog>
+    </body>
+</html>

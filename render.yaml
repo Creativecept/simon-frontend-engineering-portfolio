@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: simon-frontend-engineering-portfolio
+    runtime: static
+    buildCommand: echo "Static portfolio ready"
+    staticPublishPath: .
